@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Antonio Fernandez, Information Technology student showcasing web design, accessibility, and frontend development projects.">
+  <title>Antonio Fernandez | Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">Antonio Fernandez</a>
+
+      <div class="header-controls">
+        <button type="button" id="theme-toggle" class="btn-secondary" aria-label="Toggle dark and light theme">
+          Dark Mode
+        </button>
+        <button type="button" id="menu-toggle" class="menu-btn" aria-expanded="false" aria-controls="primary-nav">
+          Menu
+        </button>
+      </div>
+
+      <nav id="primary-nav" class="main-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Hi, I'm Antonio Fernandez</h1>
+          <p class="subtitle">IT Student &amp; Aspiring Web Developer</p>
+          <p>I build clean, responsive, and accessible websites using modern HTML5, CSS3, and JavaScript.</p>
+          <a href="#projects" class="btn-primary">View My Projects</a>
+        </div>
+        <div class="hero-image">
+          <img src="images/profile.jpg" alt="Portrait illustration of Antonio Fernandez" width="320" height="320">
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="content-section">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>I am an undergraduate student studying Information Technology and Computer Information Systems at Florida International University. I enjoy turning design ideas into functional, user-friendly web pages that work smoothly across phones, tablets, and desktops.</p>
+        <p>My current interests include frontend web development, web accessibility standards (WCAG), cloud fundamentals, and performance optimization.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="content-section alt-bg">
+      <div class="container">
+        <h2>Technical Skills</h2>
+        <p>Core technologies and tools I have practiced throughout my coursework:</p>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Skill / Technology</th>
+                <th>Category</th>
+                <th>Experience Level</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>HTML5 &amp; Semantic Markup</td>
+                <td>Frontend Structure</td>
+                <td>Intermediate</td>
+              </tr>
+              <tr>
+                <td>CSS3, Flexbox &amp; Grid</td>
+                <td>Responsive Layout</td>
+                <td>Intermediate</td>
+              </tr>
+              <tr>
+                <td>JavaScript (ES6 &amp; DOM)</td>
+                <td>Interactivity</td>
+                <td>Beginner–Intermediate</td>
+              </tr>
+              <tr>
+                <td>WCAG &amp; Lighthouse Audits</td>
+                <td>Accessibility &amp; SEO</td>
+                <td>Intermediate</td>
+              </tr>
+              <tr>
+                <td>Git &amp; GitHub Pages</td>
+                <td>Version Control &amp; Hosting</td>
+                <td>Intermediate</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="content-section">
+      <div class="container">
+        <h2>Featured Projects</h2>
+        <p>Sample projects built during COP 3835 (rendered dynamically with JavaScript):</p>
+        <div id="project-gallery" class="project-grid"></div>
+        <p id="json-status" class="status-note" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="contact" class="content-section alt-bg">
+      <div class="container">
+        <h2>Contact Me</h2>
+        <p>Have a question or want to connect? Fill out the form below.</p>
+
+        <form id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="full-name">Full Name (Required, 2–40 characters)</label>
+            <input type="text" id="full-name" name="fullName" required minlength="2" maxlength="40">
+            <span class="error-text" id="name-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address (Required)</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            <span class="error-text" id="email-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="inquiry-type">Inquiry Topic</label>
+            <select id="inquiry-type" name="inquiryType">
+              <option value="Project Collaboration">Project Collaboration</option>
+              <option value="Internship Opportunity">Internship Opportunity</option>
+              <option value="General Question">General Question</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="followup-date">Preferred Follow-Up Date</label>
+            <input type="date" id="followup-date" name="followupDate">
+          </div>
+
+          <fieldset class="form-group">
+            <legend>Preferred Contact Method</legend>
+            <label class="inline-label">
+              <input type="radio" name="contactMethod" value="Email" checked> Email
+            </label>
+            <label class="inline-label">
+              <input type="radio" name="contactMethod" value="LinkedIn"> LinkedIn
+            </label>
+          </fieldset>
+
+          <div class="form-group">
+            <label for="message">Message (Required, at least 10 characters)</label>
+            <textarea id="message" name="message" rows="4" required minlength="10" maxlength="500"></textarea>
+            <span class="error-text" id="message-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label class="inline-label">
+              <input type="checkbox" id="confirm-check" required> I confirm this message contains no sensitive personal data.
+            </label>
+            <span class="error-text" id="check-error" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="btn-primary">Send Message</button>
+        </form>
+
+        <div id="form-feedback" class="feedback-box" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Antonio Fernandez. Built for COP 3835 Final Project.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
